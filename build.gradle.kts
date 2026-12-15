@@ -17,6 +17,11 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0.0"
+sourceSets {
+getByName("main") {
+manifest.srcFile("app/src/main/AndroidManifest.xml")
+}
+}
     }
 
 
